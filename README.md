@@ -22,14 +22,14 @@ The tree size is customizable via input, and the output is rendered instantly.
 
 ## ⌲ Installation & Run
 
-#### </> Linux / macOS
+##### </> Linux / macOS
 
 ```bash
 gcc christmas_tree.c -o christmas_tree
 ./christmas_tree
 ```
 
-#### Windows (MinGW)
+##### ▨ Windows (MinGW)
 
 ```bash
 gcc christmas_tree.c -o christmas_tree.exe
